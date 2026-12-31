@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create an account using this simple sign-up form.">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Gaming sign-up demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to form</a>
+
+    <header class="site-header">
+    <span class="demo-brand">Gaming sign-up demo</span>
+    <p class="header-note">Interface preview</p>
+    <a class="header-link" href="#sign-in">Already a member? <span>Sign in</span></a>
+  </header>
+
+  <main id="main" class="page">
+    <section class="form-card" aria-labelledby="page-title">
+      <header class="intro">
+        <h1 id="page-title">Create your account</h1>
+        <p class="intro-copy">Create an account to get started.</p>
+      </header>
+
+      <p class="demo-notice">Demo only — fields are disabled and no information is collected or submitted.</p>
+      <fieldset class="signup-form" disabled aria-label="Gaming sign-up demo">
+  <div class="field">
+        
+        <div class="field">
+          <label for="username">username</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            autocomplete="off"
+            inputmode="text"
+            placeholder="Enter your username"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            inputmode="email"
+            placeholder="Enter your email address"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="new-password"
+            minlength="8"
+            maxlength="64"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}"
+            title="Use at least 8 characters, including an uppercase letter, a lowercase letter, and a number."
+            aria-describedby="password-hint"
+            required>
+          <p class="hint" id="password-hint">
+            Use at least 8 characters, including an uppercase letter, a lowercase letter, and a number.
+          </p>
+        </div>
+
+        <div class="field">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            id="confirm-password"
+            name="confirm-password"
+            type="password"
+            autocomplete="new-password"
+            minlength="8"
+            maxlength="64"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}"
+            title="Use at least 8 characters, including an uppercase letter, a lowercase letter, and a number."
+            aria-describedby="confirm-password-hint"
+            required>
+          <p class="hint" id="confirm-password-hint" aria-live="polite">
+            Re-enter your password to confirm it.
+          </p>
+        </div>
+        
+        <div >
+          <label for="dob">Date of Birth</label>
+      <input
+            id="dob"
+            name="dob"
+            type="date"
+            autocomplete="bday"
+            inputmode="text"
+            placeholder="Date of birth"
+            required>
+         </div>
+
+        <div class="terms">
+          <input
+            id="terms"
+            name="terms"
+            type="checkbox"
+            value="accepted"
+            required>
+          <label for="terms">
+            I agree to the <a href="#terms-note">terms and conditions</a>.
+          </label>
+        </div>
+        <p class="hint terms-hint" id="terms-note">
+          Please agree to the terms before creating your account.
+        </p>
+
+        <button class="submit-button" type="button" disabled>
+          Create account <span aria-hidden="true">→</span>
+        </button>
+  </div>
+      </fieldset>
+      <p class="signin-note" id="sign-in">Already have an account? <a href="#sign-in">Sign in</a></p>
+    </section>
+
+  </main>
+</body>
+</html>
